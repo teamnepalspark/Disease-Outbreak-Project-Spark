@@ -1,0 +1,121 @@
+country,date,disease,cases,deaths,recoveries,population_million
+Nigeria,2024-01-01,Cholera,51,0,42,3.7
+Nigeria,2024-02-01,Cholera,32,0,21,11.5
+Nigeria,2024-03-01,Cholera,59,1,25,19.5
+Nigeria,2024-04-01,Cholera,84,4,39,19.1
+Nigeria,2024-05-01,Cholera,82,4,61,11.8
+Nigeria,2024-06-01,Cholera,121,8,103,1.8
+Nigeria,2024-07-01,Cholera,103,1,41,16.4
+Nigeria,2024-08-01,Cholera,135,7,80,8.2
+Nigeria,2024-09-01,Cholera,153,3,127,12.4
+Nigeria,2024-10-01,Cholera,136,4,118,18.3
+Nigeria,2024-11-01,Cholera,146,8,68,20.0
+Nigeria,2024-12-01,Cholera,149,11,71,20.1
+Ghana,2024-01-01,Monkeypox,63,4,54,19.7
+Ghana,2024-02-01,Monkeypox,79,2,42,15.7
+Ghana,2024-03-01,Monkeypox,100,5,81,8.6
+Ghana,2024-04-01,Monkeypox,118,7,48,4.2
+Ghana,2024-05-01,Monkeypox,151,4,92,22.3
+Ghana,2024-06-01,Monkeypox,155,5,91,19.4
+Ghana,2024-07-01,Monkeypox,149,9,80,0.5
+Ghana,2024-08-01,Monkeypox,145,4,69,23.1
+Ghana,2024-09-01,Monkeypox,173,12,72,20.9
+Ghana,2024-10-01,Monkeypox,204,14,182,4.1
+Ghana,2024-11-01,Monkeypox,238,15,160,19.5
+Ghana,2024-12-01,Monkeypox,249,8,110,14.1
+Kenya,2024-01-01,Monkeypox,52,3,45,6.2
+Kenya,2024-02-01,Monkeypox,70,0,41,17.9
+Kenya,2024-03-01,Monkeypox,109,3,84,19.9
+Kenya,2024-04-01,Monkeypox,118,5,78,9.2
+Kenya,2024-05-01,Monkeypox,102,2,70,22.5
+Kenya,2024-06-01,Monkeypox,138,9,77,12.9
+Kenya,2024-07-01,Monkeypox,130,3,64,4.9
+Kenya,2024-08-01,Monkeypox,154,4,106,9.3
+Kenya,2024-09-01,Monkeypox,183,8,86,1.6
+Kenya,2024-10-01,Monkeypox,194,7,87,16.0
+Kenya,2024-11-01,Monkeypox,224,3,124,1.2
+Kenya,2024-12-01,Monkeypox,221,10,90,1.3
+Ethiopia,2024-01-01,Meningitis,58,2,30,19.6
+Ethiopia,2024-02-01,Meningitis,65,1,40,15.0
+Ethiopia,2024-03-01,Meningitis,83,6,43,1.4
+Ethiopia,2024-04-01,Meningitis,75,5,44,1.2
+Ethiopia,2024-05-01,Meningitis,57,2,47,11.7
+Ethiopia,2024-06-01,Meningitis,97,6,82,21.6
+Ethiopia,2024-07-01,Meningitis,117,4,53,24.0
+Ethiopia,2024-08-01,Meningitis,113,3,58,2.7
+Ethiopia,2024-09-01,Meningitis,151,8,90,11.5
+Ethiopia,2024-10-01,Meningitis,141,5,72,18.2
+Ethiopia,2024-11-01,Meningitis,132,1,69,9.1
+Ethiopia,2024-12-01,Meningitis,169,8,69,23.0
+South Africa,2024-01-01,Ebola,67,4,52,12.3
+South Africa,2024-02-01,Ebola,53,1,41,23.5
+South Africa,2024-03-01,Ebola,76,4,52,11.3
+South Africa,2024-04-01,Ebola,97,1,54,6.8
+South Africa,2024-05-01,Ebola,84,3,49,11.3
+South Africa,2024-06-01,Ebola,115,2,84,0.8
+South Africa,2024-07-01,Ebola,140,10,111,4.3
+South Africa,2024-08-01,Ebola,173,4,149,21.7
+South Africa,2024-09-01,Ebola,209,13,164,24.0
+South Africa,2024-10-01,Ebola,248,18,203,15.9
+South Africa,2024-11-01,Ebola,256,19,143,6.2
+South Africa,2024-12-01,Ebola,243,13,114,5.9
+Cameroon,2024-01-01,Cholera,46,1,38,11.3
+Cameroon,2024-02-01,Cholera,35,1,21,4.3
+Cameroon,2024-03-01,Cholera,32,1,17,20.2
+Cameroon,2024-04-01,Cholera,28,1,15,22.6
+Cameroon,2024-05-01,Cholera,15,0,9,16.0
+Cameroon,2024-06-01,Cholera,45,2,22,12.2
+Cameroon,2024-07-01,Cholera,43,0,33,24.3
+Cameroon,2024-08-01,Cholera,50,3,44,23.2
+Cameroon,2024-09-01,Cholera,36,1,21,4.5
+Cameroon,2024-10-01,Cholera,69,4,37,24.5
+Cameroon,2024-11-01,Cholera,50,2,32,13.0
+Cameroon,2024-12-01,Cholera,58,0,47,13.4
+Uganda,2024-01-01,Malaria,40,0,24,7.3
+Uganda,2024-02-01,Malaria,31,0,15,19.4
+Uganda,2024-03-01,Malaria,56,1,39,20.8
+Uganda,2024-04-01,Malaria,92,4,59,7.2
+Uganda,2024-05-01,Malaria,85,1,62,15.9
+Uganda,2024-06-01,Malaria,77,3,38,2.1
+Uganda,2024-07-01,Malaria,103,4,84,22.9
+Uganda,2024-08-01,Malaria,116,7,65,21.1
+Uganda,2024-09-01,Malaria,151,11,67,10.5
+Uganda,2024-10-01,Malaria,179,7,149,7.0
+Uganda,2024-11-01,Malaria,170,8,151,1.4
+Uganda,2024-12-01,Malaria,194,6,135,0.6
+Tanzania,2024-01-01,Meningitis,51,0,29,6.5
+Tanzania,2024-02-01,Meningitis,84,5,47,17.9
+Tanzania,2024-03-01,Meningitis,88,4,74,7.6
+Tanzania,2024-04-01,Meningitis,74,5,47,13.1
+Tanzania,2024-05-01,Meningitis,87,5,40,6.5
+Tanzania,2024-06-01,Meningitis,72,1,35,3.0
+Tanzania,2024-07-01,Meningitis,68,3,59,1.0
+Tanzania,2024-08-01,Meningitis,107,6,53,0.9
+Tanzania,2024-09-01,Meningitis,125,6,78,6.3
+Tanzania,2024-10-01,Meningitis,133,2,111,18.1
+Tanzania,2024-11-01,Meningitis,115,3,72,14.9
+Tanzania,2024-12-01,Meningitis,143,4,65,10.4
+Rwanda,2024-01-01,Malaria,61,1,31,16.9
+Rwanda,2024-02-01,Malaria,70,4,33,20.7
+Rwanda,2024-03-01,Malaria,110,5,82,15.1
+Rwanda,2024-04-01,Malaria,128,5,76,23.6
+Rwanda,2024-05-01,Malaria,157,5,94,21.0
+Rwanda,2024-06-01,Malaria,182,7,162,20.2
+Rwanda,2024-07-01,Malaria,220,7,132,14.2
+Rwanda,2024-08-01,Malaria,220,10,193,23.4
+Rwanda,2024-09-01,Malaria,215,15,157,0.8
+Rwanda,2024-10-01,Malaria,201,9,87,11.1
+Rwanda,2024-11-01,Malaria,213,12,109,10.8
+Rwanda,2024-12-01,Malaria,218,14,189,16.0
+Senegal,2024-01-01,Cholera,47,2,25,17.1
+Senegal,2024-02-01,Cholera,44,2,35,1.4
+Senegal,2024-03-01,Cholera,30,0,19,11.1
+Senegal,2024-04-01,Cholera,70,0,31,9.0
+Senegal,2024-05-01,Cholera,60,1,41,23.9
+Senegal,2024-06-01,Cholera,72,5,31,15.0
+Senegal,2024-07-01,Cholera,111,2,51,3.7
+Senegal,2024-08-01,Cholera,109,8,75,7.2
+Senegal,2024-09-01,Cholera,136,2,91,21.1
+Senegal,2024-10-01,Cholera,155,9,79,10.0
+Senegal,2024-11-01,Cholera,170,10,107,13.9
+Senegal,2024-12-01,Cholera,189,8,152,1.3
